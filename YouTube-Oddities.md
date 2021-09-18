@@ -1,6 +1,6 @@
 This is my place to document things I've found about YouTube and it's API. The examples for some of these may not last forever.
 
-Generally these are not 'issues 'but just how YouTube and the API work. 
+Generally these are not 'issues' but just how YouTube and the API work. 
 Due to these oddities in addition to the behavior of non-oddities I would recommend not to trust any field of the API to 100% be available or as you expect.
 Always handle the case as if something didn't come back even when you expect it to.
 
