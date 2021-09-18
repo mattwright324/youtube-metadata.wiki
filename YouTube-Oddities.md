@@ -64,7 +64,7 @@ Other examples using this same trick
 - https://www.youtube.com/channel/UC20vb-R_px4CguHzzBPhoyQ (Old: EminemVEVO)
 - https://www.youtube.com/channel/UCfM3zsQsOnfWNUppiycmBuw (New: EminemMusic)
 
-Interacting with any video from old channel in the YouTube interface will redirect you back to the new one. 
+Interacting with any video from the old channel in the YouTube interface will redirect you back to the new one. 
 The old channel name and reference will never display except in the API.
 
 Also, to get every video in the API as displayed on the new channel you would need both channel ids.
