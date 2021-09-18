@@ -59,6 +59,16 @@ Other examples using this same trick
 
 ## Channel Weirdness
 
+### Old channel, new channel
+
+- https://www.youtube.com/channel/UC20vb-R_px4CguHzzBPhoyQ (Old: EminemVEVO)
+- https://www.youtube.com/channel/UCfM3zsQsOnfWNUppiycmBuw (New: EminemMusic)
+
+Interacting with any video from old channel in the YouTube interface will redirect you back to the new one. 
+The old channel name and reference will never display except in the API.
+You can't get the videos from the old channel with the new channel's channelId.
+You would need both channelIds to get all videos as displayed on the new channel.
+
 ### More from YouTube
 
 On the sidebar YouTube under 'More from YouTube' there are several subsections of categorized media. These are 'channels' though they are not really channels but they do have channel ids and urls.
@@ -123,15 +133,5 @@ Music topics:
 Gaming topics:
 - https://www.youtube.com/channel/UCXzGWycANrrfyBmzX6JMsvQ (Fortnite - Topic)
 - https://www.youtube.com/channel/UCQvWX73GQygcwXOTSf_VDVg (Minecraft - Topic)
-
-### Old channel, new channel
-
-- https://www.youtube.com/channel/UC20vb-R_px4CguHzzBPhoyQ (Old: EminemVEVO)
-- https://www.youtube.com/channel/UCfM3zsQsOnfWNUppiycmBuw (New: EminemMusic)
-
-Interacting with any video from old channel in the YouTube interface will redirect you back to the new one. 
-The old channel name and reference will never display except in the API.
-You can't get the videos from the old channel with the new channel's channelId.
-You would need both channelIds to get all videos as displayed on the new channel.
 
 
