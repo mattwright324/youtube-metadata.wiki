@@ -66,8 +66,9 @@ Other examples using this same trick
 
 Interacting with any video from old channel in the YouTube interface will redirect you back to the new one. 
 The old channel name and reference will never display except in the API.
-You can't get the videos from the old channel with the new channel's channelId.
-You would need both channelIds to get all videos as displayed on the new channel.
+
+Also, to get every video in the API as displayed on the new channel you would need both channel ids.
+Each channel has its own set of channels in the API.
 
 ### More from YouTube
 
