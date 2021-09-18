@@ -103,11 +103,11 @@ Shows however work differently than movies. You can get a show's channelId by qu
 
 ### Show to channel
 
-Shows have their own custom URL pattern with a value that looks like a channelId.
+Shows have their own custom URL pattern with a value that looks like a channelId. This value is not accepted in the `channels.list` API.
 
 - https://www.youtube.com/show/SCABsAlkY55kBhDpvVPd9E2A
 
-If you transform the `SC...` to `UC...` then it is readable like normal channelId.
+If you transform the `SC...` to `UC...` then it is readable like normal channelId. This value does work in the `channels.list` API.
 
 - https://www.youtube.com/channel/UCABsAlkY55kBhDpvVPd9E2A
 
@@ -123,3 +123,15 @@ Music topics:
 Gaming topics:
 - https://www.youtube.com/channel/UCXzGWycANrrfyBmzX6JMsvQ (Fortnite - Topic)
 - https://www.youtube.com/channel/UCQvWX73GQygcwXOTSf_VDVg (Minecraft - Topic)
+
+### Old channel, new channel
+
+- https://www.youtube.com/channel/UC20vb-R_px4CguHzzBPhoyQ (Old: EminemVEVO)
+- https://www.youtube.com/channel/UCfM3zsQsOnfWNUppiycmBuw (New: EminemMusic)
+
+Interacting with any video from old channel in the YouTube interface will redirect you back to the new one. 
+The old channel name and reference will never display except in the API.
+You can't get the videos from the old channel with the new channel's channelId.
+You would need both channelIds to get all videos as displayed on the new channel.
+
+
