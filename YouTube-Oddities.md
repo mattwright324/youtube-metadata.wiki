@@ -1,6 +1,8 @@
 This is my place to document things I've found about YouTube and it's API. The examples for some of these may not last forever.
 
-## Comments missing channel information
+## API Weirdness
+
+### Comments missing channel information
 
 https://www.youtube.com/watch?v=aWAod8ZmAuc&lc=Ugy9fRFjedh7r5c1lZJ4AaABAg
 
@@ -27,13 +29,13 @@ The channel looks blank on the webpage and the API returns no information for it
 ```
 [comments.list API Explorer](https://developers.google.com/youtube/v3/docs/comments/list?apix_params=%7B%22part%22%3A%5B%22snippet%22%5D%2C%22id%22%3A%5B%22Ugy9fRFjedh7r5c1lZJ4AaABAg%22%5D%7D)
 
-## Limit for playlistItems.list
+### Limit for playlistItems.list
 
 There is an undocumented limit of 20,000 videos you can retrieve from any playlist (channel uploads and otherwise) with a YouTube API key.
 
 [StackOverflow issue](https://stackoverflow.com/q/64339715/2650847)
 
-## Channels with extremely long names
+### Channels with extremely long names
 
 The limit for channel titles as of today is [30 characters](https://developers.google.com/youtube/v3/docs/channels). However, this limit can be broken by [modifying client side validation in one of YouTube's features](https://youtu.be/iqMrGb0MaKY?t=284).
 
@@ -55,17 +57,45 @@ Other examples using this same trick
 - https://www.youtube.com/channel/UC_g-yxm_VHmFfUvgEE8ZwOA (451 characters)
 - https://www.youtube.com/channel/UCbqb18xg2_9n92LRe-w6_4g (100 characters)
 
-## More from YouTube
+## Channel Weirdness
+
+### More from YouTube
 
 On the sidebar YouTube under 'More from YouTube' there are several subsections of categorized media. These are 'channels' though they are not really channels but they do have channel ids and urls.
 
 - https://www.youtube.com/channel/UCqVDpXKLmKeBU_yyt_QkItQ (YouTube Originals)
+- https://www.youtube.com/channel/UClgRkhTL3_hImCAmdLfDE4g (Movies & Shows)
+- https://www.youtube.com/channel/UCOpNcN46UbXVtpKMrmU4Abg (Gaming)
 - https://www.youtube.com/channel/UC4R8DWoMoI7CAwX8_LjQHig (Live)
-- https://www.youtube.com/channel/UClgRkhTL3_hImCAmdLfDE4g (Movies & Shows base)
 - https://www.youtube.com/channel/UCrpQ4p1Ql_hG8rKXIKM1MOQ (Fashion & Beauty)
 - https://www.youtube.com/channel/UCtFRv9O2AHqOZjjynzrv-xg (Learning)
 - https://www.youtube.com/channel/UCEgdi0XIXXZ-qJOFPf4JSKw (Sports)
 
-[YouTube Gaming](https://www.youtube.com/gaming) looks the same and should have a channel id and url like the rest but I have been unable to find its channelId.
+### Movies & Shows
 
-## 
+In the API it is called "YouTube Movies" but is displayed as "Movies & Shows" everywhere else.
+
+```json
+{
+  "publishedAt": "2015-06-10T20:32:27Z",
+  "channelId": "UClgRkhTL3_hImCAmdLfDE4g",
+  "title": "YouTube Movies",
+  "description": "YouTube's movies destination featuring the latest new releases, blockbusters and more.",
+}
+```
+
+Movies & Shows has a main channel but also has multiple sub channels that redirect back to the main channel.
+
+- https://www.youtube.com/channel/UClgRkhTL3_hImCAmdLfDE4g (Main: Movies & Shows)
+- https://www.youtube.com/channel/UCHMViWNp4P23_FHAtxl4bVA (Sub: You Only Live Twice)
+- https://www.youtube.com/channel/UCAjp-GvMwrxvNkTmSTJBx_w (Sub: Die Another Day)
+- https://www.youtube.com/channel/UCqp8ynoa9Ek-sX4Ig4O2y5w (Sub: The Lord of the Rings (1978))
+- ... and many more
+
+There is a unique channelId for what seems like every movie though redirects when visited in the browser. 
+Each instance has different localized versions of that particular movie.
+
+Shows however work differently than movies. Their channelIds do not redirect but just do not load or do anything.
+
+- https://www.youtube.com/channel/UCRvJJOwORJs358z8JAbx6KQ (Adventures of Sonic the Hedgehog)
+- https://www.youtube.com/channel/UC9flJXukGXrCdBK6hnf358g (Chowder)
