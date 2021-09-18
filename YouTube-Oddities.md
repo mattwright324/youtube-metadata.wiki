@@ -2,7 +2,7 @@ This is my place to document things I've found about YouTube and it's API. The e
 
 Generally these are not 'issues 'but just how YouTube and the API work. 
 Due to these oddities in addition to the behavior of non-oddities I would recommend not to trust any field of the API to 100% be available.
-Always handle the case as if something shouldn't come back when you expect it to.
+Always handle the case as if something didn't come back even when you expect it to.
 
 ## API Weirdness
 
