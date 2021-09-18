@@ -63,7 +63,8 @@ Other examples using this same trick
 
 On the sidebar YouTube under 'More from YouTube' there are several subsections of categorized media. These are 'channels' though they are not really channels but they do have channel ids and urls.
 
-- https://www.youtube.com/channel/UCqVDpXKLmKeBU_yyt_QkItQ (YouTube Originals)
+- https://www.youtube.com/channel/UCqVDpXKLmKeBU_yyt_QkItQ (Originals)
+- https://www.youtube.com/channel/UCStaiwu-FAgp_RC_tBiLh9A (Music)
 - https://www.youtube.com/channel/UClgRkhTL3_hImCAmdLfDE4g (Movies & Shows)
 - https://www.youtube.com/channel/UCOpNcN46UbXVtpKMrmU4Abg (Gaming)
 - https://www.youtube.com/channel/UC4R8DWoMoI7CAwX8_LjQHig (Live)
@@ -95,7 +96,7 @@ Movies & Shows has a main channel but also has multiple sub channels that redire
 There is a unique channelId for what seems like every movie though redirects when visited in the browser. 
 Each instance has different localized versions of that particular movie.
 
-Shows however work differently than movies. You can get a show's channelId by querying the videoId of an episode of the show. Their channelIds do not redirect but just do not load, do anything, and do not come back in the API.
+Shows however work differently than movies. You can get a show's channelId by querying the videoId of an episode of the show. The channel for these look like channels and have the episodes listed in the videos section. However, these channels never come back in the API.
 
 - https://www.youtube.com/channel/UCRvJJOwORJs358z8JAbx6KQ (Adventures of Sonic the Hedgehog)
 - https://www.youtube.com/channel/UC9flJXukGXrCdBK6hnf358g (Chowder)
@@ -106,7 +107,19 @@ Shows have their own custom URL pattern with a value that looks like a channelId
 
 - https://www.youtube.com/show/SCABsAlkY55kBhDpvVPd9E2A
 
-If you transform the `SC...` to `UC...` then it is readable like normal channelIds.
+If you transform the `SC...` to `UC...` then it is readable like normal channelId.
 
 - https://www.youtube.com/channel/UCABsAlkY55kBhDpvVPd9E2A
 
+### Topic channels
+
+Many channels for Gaming and Music are made as topic channels. 
+All of the videos on Music topic channels have comments disabled.
+Some of those older music videos before this was the case did have comments and they are now only accessible via `commentThreads.list` in the API.
+
+Music topics:
+- https://www.youtube.com/channel/UCpGhWPSS2rAmjqBvwfWYxpQ (Mick Gordon - Topic)
+
+Gaming topics:
+- https://www.youtube.com/channel/UCXzGWycANrrfyBmzX6JMsvQ (Fortnite - Topic)
+- https://www.youtube.com/channel/UCQvWX73GQygcwXOTSf_VDVg (Minecraft - Topic)
