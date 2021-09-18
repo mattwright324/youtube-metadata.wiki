@@ -95,7 +95,18 @@ Movies & Shows has a main channel but also has multiple sub channels that redire
 There is a unique channelId for what seems like every movie though redirects when visited in the browser. 
 Each instance has different localized versions of that particular movie.
 
-Shows however work differently than movies. Their channelIds do not redirect but just do not load or do anything.
+Shows however work differently than movies. You can get a show's channelId by querying the videoId of an episode of the show. Their channelIds do not redirect but just do not load, do anything, and do not come back in the API.
 
 - https://www.youtube.com/channel/UCRvJJOwORJs358z8JAbx6KQ (Adventures of Sonic the Hedgehog)
 - https://www.youtube.com/channel/UC9flJXukGXrCdBK6hnf358g (Chowder)
+
+### Show to channel
+
+Shows have their own custom URL pattern with a value that looks like a channelId.
+
+- https://www.youtube.com/show/SCABsAlkY55kBhDpvVPd9E2A
+
+If you transform the `SC...` to `UC...` then it is readable like normal channelIds.
+
+- https://www.youtube.com/channel/UCABsAlkY55kBhDpvVPd9E2A
+
