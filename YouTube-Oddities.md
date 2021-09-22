@@ -112,11 +112,11 @@ Shows however work differently than movies. You can get a show's channelId by qu
 
 ### Show to channel
 
-Shows have their own custom URL pattern with a value that looks like a channelId. This value is not accepted in the `channels.list` API.
+Shows have their own custom URL pattern with a value that looks like a channelId.
 
 - https://www.youtube.com/show/SCABsAlkY55kBhDpvVPd9E2A
 
-If you transform the `SC...` to `UC...` then it is readable like normal channelId. This value does work in the `channels.list` API.
+If you transform the `SC...` to `UC...` then it is readable like normal channelId.
 
 - https://www.youtube.com/channel/UCABsAlkY55kBhDpvVPd9E2A
 
