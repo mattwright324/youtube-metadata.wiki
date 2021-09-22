@@ -1,5 +1,11 @@
 A place to note things about the YouTube API that I've found.
 
+### Limit for playlistItems.list
+
+There is an undocumented limit of 20,000 videos you can retrieve from any playlist (channel uploads and otherwise) with a YouTube API key.
+
+[StackOverflow issue](https://stackoverflow.com/q/64339715/2650847)
+
 ### Video properties disabled
 
 There is a basic way to determine when comments, views, and likes/dislikes have been disabled.
