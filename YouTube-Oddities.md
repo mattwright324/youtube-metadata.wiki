@@ -66,7 +66,7 @@ Interacting with any video from the old channel in the YouTube interface will re
 The old channel name and reference will never display except in the API.
 
 Also, to get every video in the API as displayed on the new channel you would need both channel ids.
-Each channel has its own set of channels in the API.
+Each channel has its own set of videos in the API.
 
 ### More from YouTube
 
