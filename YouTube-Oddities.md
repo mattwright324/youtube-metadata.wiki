@@ -116,7 +116,7 @@ Shows have their own custom URL pattern with a value that looks like a channelId
 
 - https://www.youtube.com/show/SCABsAlkY55kBhDpvVPd9E2A
 
-If you transform the `SC...` to `UC...` then it is readable like normal channelId.
+If you transform the `SC...` to `UC...` then it is readable like normal channelId. However, as mentioned before, show channels do not come back in the API.
 
 - https://www.youtube.com/channel/UCABsAlkY55kBhDpvVPd9E2A
 
