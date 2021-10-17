@@ -1,10 +1,26 @@
 A place to note things about the YouTube API that I've found.
 
+### Seemingly no limit for commentThreads.list
+
+Given other undocumented limits it was surprising that you are able to retrieve all 11,000,000 comments from a single video given your project has to quota to do so. With a maximum of 100 per page, and 1 quota per request, would approximately eat up at least 110,000 quota units not counting reply threads.
+
+https://www.youtube.com/watch?v=jNQXAC9IVRw
+
+```json
+{
+    "viewCount": "194562166",
+    "likeCount": "9583686",
+    "dislikeCount": "214760",
+    "favoriteCount": "0",
+    "commentCount": "10934205"
+}
+```
+
 ### Limit for search.list
 
 There is an undocumented limit for search results. Despite the total results being shown as 1,000,000 or some other high number, you at most can get only around 750 total or 15 pages of results from any search. On the last page of actual results the `nextPageToken` will be omitted.
 
-```
+```json
 {
   "kind": "youtube#searchListResponse",
   "nextPageToken": "CAUQAA",
