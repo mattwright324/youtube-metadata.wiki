@@ -2,7 +2,7 @@ A place to note things about the YouTube API that I've found.
 
 ### Limit for search.list
 
-There is an undocumented limit for search results. Despite the total results being shown as 1,000,000 or some other high number, you at most can get only around 750 total or 15 pages of results from any search. On the last page of actual results the `nextPageToken` will omitted.
+There is an undocumented limit for search results. Despite the total results being shown as 1,000,000 or some other high number, you at most can get only around 750 total or 15 pages of results from any search. On the last page of actual results the `nextPageToken` will be omitted.
 
 ```
 {
