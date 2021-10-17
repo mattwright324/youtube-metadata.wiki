@@ -7,9 +7,10 @@ There is an undocumented limit for search results. Despite the total results bei
 ```
 {
   "kind": "youtube#searchListResponse",
+  "nextPageToken": "CAUQAA",
   "pageInfo": {
     "totalResults": 1000000,
-    "resultsPerPage": 5
+    "resultsPerPage": 50
   }
 }
 ```
