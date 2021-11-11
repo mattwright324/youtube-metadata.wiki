@@ -44,7 +44,7 @@ There is a basic way to determine when comments, views, and likes/dislikes have 
 Querying the part `statistics` in `videos.list` when...
 
 - `viewCount` is missing then views are disabled
-- `likeCount` and `dislikeCount` is missing then likes are disabled
+- `likeCount` is missing then likes are disabled
 - `commentCount` is missing then comments are disabled
 
 ### Video comments accessibility
