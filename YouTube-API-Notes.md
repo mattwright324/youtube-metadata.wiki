@@ -37,6 +37,8 @@ There is an undocumented limit of 20,000 videos you can retrieve from any playli
 
 [StackOverflow issue](https://stackoverflow.com/q/64339715/2650847)
 
+However, playlists other than the uploads playlist can only have 5,000 videos in them total. Likes, favorites, and any other created playlist.
+
 ### Video properties disabled
 
 There is a basic way to determine when comments, views, and likes/dislikes have been disabled.
