@@ -55,6 +55,12 @@ Other examples using this same trick
 - https://www.youtube.com/channel/UC_g-yxm_VHmFfUvgEE8ZwOA (451 characters)
 - https://www.youtube.com/channel/UCbqb18xg2_9n92LRe-w6_4g (100 characters)
 
+### Video with 249 allowed countries
+
+Typically video region restrictions will have some listed in either allowed or blocked. 249 is the current total country count and when in the blocked section this means worldwide.
+
+However, (need to find an example again) it is possible for 249 countries to appear in the allowed list. It's not clear why this happens as it is the same has having no restriction at all.
+
 ## Channel Weirdness
 
 ### Old channel, new channel
