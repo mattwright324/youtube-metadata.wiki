@@ -57,7 +57,7 @@ Other examples using this same trick
 
 ### Video with 249 allowed countries
 
-Typically video region restrictions will have some listed in either allowed or blocked. 249 is the current total country count and when in the blocked section this means worldwide.
+Typically video region restrictions will have some listed in either allowed or blocked. 249 is the current total country count and is equivalent to 'worldwide'.
 
 However, it is possible for 249 countries to appear in the allowed list. It's not clear why this happens as it is the same has having no restriction at all. It seems to occur most frequently with music videos, potentially they had actual blocks at one point and the only way it can be undone is to move everything to allowed?
 
