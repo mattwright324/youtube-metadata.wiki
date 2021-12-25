@@ -4,8 +4,6 @@ Generally these are not 'issues' but just how YouTube and the API work.
 Due to these oddities in addition to the behavior of non-oddities I would recommend not to trust any field of the API to 100% be available or as you expect.
 Always handle the case as if something didn't come back even when you expect it to.
 
-## API Weirdness
-
 ### Comments missing channel information
 
 https://www.youtube.com/watch?v=aWAod8ZmAuc&lc=Ugy9fRFjedh7r5c1lZJ4AaABAg
@@ -98,8 +96,6 @@ However, it is possible for 249 countries to appear in the allowed list. It's no
 }
 ```
 
-## Channel Weirdness
-
 ### Old channel, new channel
 
 - https://www.youtube.com/channel/UC20vb-R_px4CguHzzBPhoyQ (Old: EminemVEVO)
@@ -177,4 +173,8 @@ Gaming topics:
 - https://www.youtube.com/channel/UCXzGWycANrrfyBmzX6JMsvQ (Fortnite - Topic)
 - https://www.youtube.com/channel/UCQvWX73GQygcwXOTSf_VDVg (Minecraft - Topic)
 
+### This video is unavailable on this device
 
+https://www.youtube.com/watch?v=V2Afni3S-ok
+
+The actual video is not playable because it is too long. You can still query in the API and view comments. It is not deleted or made private.
