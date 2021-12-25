@@ -1,0 +1,132 @@
+How can you tell if a video is deleted or private? What statuses are there?
+
+The way it is displayed has changed over the years, this is how it looks as of 2022.
+
+When you visit a video directly...
+
+## Private
+
+This status indicates that the video was made private.
+
+1. This video is private
+
+![](https://i.imgur.com/ExQiZ4m.png)
+
+Example: https://youtu.be/_oaaVJ2viZ8
+
+## Deleted
+
+These statuses indicate that the video was deleted.
+
+1. This video has been removed by the uploader
+
+![](https://i.imgur.com/OWWTK8u.png)
+
+Example: https://youtu.be/3wbZA8SMB0Q
+
+2. This video has been removed for violating YouTube's Community Guidelines
+
+![](https://i.imgur.com/tkbSF7B.png)
+
+Example: https://youtu.be/cGFX-azsj4I
+
+3. This video has been removed for violating YouTube's policy on {POLICY}
+
+![](https://i.imgur.com/geabscL.png)
+
+Example: https://youtu.be/1ER67r8OCW8
+
+4. This video has been removed for violating YouTube's Terms of Service
+
+![](https://i.imgur.com/zyHB8x0.png)
+
+Example: https://youtu.be/54Ihi0x8DiU
+
+5. This video is no longer available because the uploader has closed their YouTube account.
+
+![](https://i.imgur.com/i39UGxy.png)
+
+Example: https://youtu.be/GK0GwZKZiFQ
+
+6. This video is no longer available because the YouTube account associated with this video has been terminated. 
+
+![](https://i.imgur.com/vKyq5zL.png)
+
+Example: https://youtu.be/3eUqkTztEJU
+
+7. This video is no longer available due to a copyright claim by {COMPANY} 
+
+![](https://i.imgur.com/UILc7r4.png)
+
+Example: https://youtu.be/3d0v4I7-TFk
+
+8. This video isn't available anymore
+
+![](https://i.imgur.com/CpvyEsx.png)
+
+Example: https://youtu.be/No3zciyIBQE
+
+9. This video was removed because it was too long
+
+![](https://i.imgur.com/5RcIhqg.png)
+
+Example: https://youtu.be/gh33c7z6GJw
+
+### API
+
+However, despite the detailed explanations above, you do not get much from the YouTube API.
+
+## Playlist
+
+You can also determine the status of a video that are in playlists. However, it had to be added to the playlist before it was made unavailable.
+
+![Playlist private](https://i.imgur.com/gxLj7a5.png)
+![Playlist deleted](https://i.imgur.com/vBrnDKD.png)
+
+### API
+
+Fortunately you can determine if a video was private vs deleted by the title and lack of videoOwnerChannelId from `playlistItems.list` given it was already in a playlist. You cannot add a currently unavailable video to an existing playlist.
+
+```json
+{
+  "kind": "youtube#playlistItem",
+  "etag": "kSsB1vup18LEJi4vHGXO9_IbH3g",
+  "id": "UEwwZFYySGVmT25LNDFTNG0zcUpCRVVWT0FtNFVteG5nWi4zMDg5MkQ5MEVDMEM1NTg2",
+  "snippet": {
+    "publishedAt": "2020-10-16T14:13:40Z",
+    "channelId": "UCxbp_aQSTqaIXCATD0-3nDQ",
+    "title": "Private video",
+    "description": "This video is private.",
+    "thumbnails": {},
+    "channelTitle": "Cop Oswald",
+    "playlistId": "PL0dV2HefOnK41S4m3qJBEUVOAm4UmxngZ",
+    "position": 10,
+    "resourceId": {
+      "kind": "youtube#video",
+      "videoId": "_oaaVJ2viZ8"
+    }
+  }
+}
+```
+
+```json
+{
+  "kind": "youtube#playlistItem",
+  "etag": "y2814aFI4CRQSGOoLMPpmsnTkz8",
+  "id": "UEwwZFYySGVmT25LNDFTNG0zcUpCRVVWT0FtNFVteG5nWi4yQUE2Q0JEMTk4NTM3RTZC",
+  "snippet": {
+    "publishedAt": "2020-10-27T13:23:01Z",
+    "channelId": "UCxbp_aQSTqaIXCATD0-3nDQ",
+    "title": "Deleted video",
+    "description": "This video is unavailable.",
+    "thumbnails": {},
+    "channelTitle": "Cop Oswald",
+    "playlistId": "PL0dV2HefOnK41S4m3qJBEUVOAm4UmxngZ",
+    "position": 19,
+    "resourceId": {
+      "kind": "youtube#video",
+      "videoId": "71BtxJV0zqw"
+    }
+  }
+}
+```
