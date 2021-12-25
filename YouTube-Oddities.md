@@ -178,3 +178,17 @@ Gaming topics:
 https://www.youtube.com/watch?v=V2Afni3S-ok
 
 The actual video is not playable because it is too long. You can still query in the API and view comments. It is not deleted or made private.
+
+The most likely reason for this video in particular is that it is over 3 months long or 100 days.
+
+```json
+{
+    "duration": "P100DT15H6M19S",
+    "dimension": "2d",
+    "definition": "sd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+}
+```
