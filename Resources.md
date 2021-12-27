@@ -1,0 +1,10 @@
+Various resources related to YouTube metadata that may be helpful.
+
+- https://wiki.archiveteam.org/index.php/YouTube
+- https://wiki.archiveteam.org/index.php/YouTube/Technical_details
+- https://archive.org/details/archiveteam?query=youtube
+- https://filmot.com/
+- https://returnyoutubedislike.com/
+- https://returnyoutubedislikeapi.com/swagger/index.html
+- https://developers.google.com/youtube/v3/docs
+- https://developers.google.com/youtube/v3/revision_history
