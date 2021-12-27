@@ -8,3 +8,4 @@ Various resources related to YouTube metadata that may be helpful.
 - https://returnyoutubedislikeapi.com/swagger/index.html
 - https://developers.google.com/youtube/v3/docs
 - https://developers.google.com/youtube/v3/revision_history
+- https://socialblade.com/
