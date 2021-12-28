@@ -66,6 +66,8 @@ Example: https://youtu.be/3d0v4I7-TFk
 
 Example: https://youtu.be/No3zciyIBQE
 
+This also seems to appear for videoIds that do not exist yet or are even valid. Possibly this is the catch-all, if it doesn't have the detail to say one of the other messages this will return?
+
 9. This video was removed because it was too long
 
 ![](https://i.imgur.com/5RcIhqg.png)
@@ -74,7 +76,7 @@ Example: https://youtu.be/gh33c7z6GJw
 
 ### API
 
-However, despite the detailed explanations above, you do not get much from the YouTube API.
+However, despite the detailed explanations above, you do not get much from the YouTube API. At most you'll only be able to get `videoNotFound`.
 
 ## Playlist
 
