@@ -80,7 +80,7 @@ However, despite the detailed explanations above, you do not get much from the Y
 
 ## Playlist
 
-You can also determine the status of a video that are in playlists. However, it had to be added to the playlist before it was made unavailable.
+You can also determine the status of a video that are in playlists. However, it had to be added to the playlist before it was made unavailable unless it was the video owner. Creators can put their own private videos into their own created playlists.
 
 ![Playlist private](https://i.imgur.com/gxLj7a5.png)
 ![Playlist deleted](https://i.imgur.com/vBrnDKD.png)
