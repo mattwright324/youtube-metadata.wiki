@@ -53,6 +53,21 @@ Other examples using this same trick
 - https://www.youtube.com/channel/UC_g-yxm_VHmFfUvgEE8ZwOA (451 characters)
 - https://www.youtube.com/channel/UCbqb18xg2_9n92LRe-w6_4g (100 characters)
 
+### Video without a title
+
+Unsure how this is done, a video can have no title at all. It is not a [Zero-width space](https://en.wikipedia.org/wiki/Zero-width_space) which you can currently use as a title, this is just blank.
+
+```json
+{
+    "publishedAt": "2010-04-26T13:28:59Z",
+    "channelId": "UC2VVIGlxmkQ5hMu-MouLiJw",
+    "title": "",
+    "description": " "
+}
+```
+
+- https://youtu.be/OYY5Vh0sHy8
+
 ### Video with 249 allowed countries
 
 Typically video region restrictions will have some listed in either allowed or blocked. 249 is the current total country count and is equivalent to 'worldwide'.
