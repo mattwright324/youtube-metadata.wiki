@@ -9,3 +9,4 @@ Various resources related to YouTube metadata that may be helpful.
 - https://developers.google.com/youtube/v3/docs
 - https://developers.google.com/youtube/v3/revision_history
 - https://socialblade.com/
+- https://www.reddit.com/r/YTdatahoarding/
