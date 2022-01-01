@@ -12,3 +12,4 @@ Various resources related to YouTube metadata that may be helpful.
 - https://www.reddit.com/r/YTdatahoarding/
 - https://github.com/yt-dlp/yt-dlp
 - https://github.com/ytdl-org/youtube-dl
+- https://github.com/tombulled/innertube
