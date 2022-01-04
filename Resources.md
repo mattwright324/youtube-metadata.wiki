@@ -14,7 +14,6 @@ Various resources related to YouTube metadata that may be helpful.
 - https://github.com/ytdl-org/youtube-dl
 - https://github.com/tombulled/innertube
 - https://vancedapp.com/
-
 - https://archive.org
 - https://archive.org/help/wayback_api.php
 - https://archive.org/help/aboutsearch.htm
