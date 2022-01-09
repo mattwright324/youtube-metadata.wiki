@@ -14,7 +14,7 @@ This status indicates that the video was made private.
 
 Example: https://youtu.be/_oaaVJ2viZ8
 
-The video was made private. This could have been done in mass by [hiding the channel](https://support.google.com/youtube/answer/55759#zippy=%2Chide-your-channel-temporarily) if all content on a channel appears to be missing.
+Aside from manual privating, this also could have been done in mass by [hiding the channel](https://support.google.com/youtube/answer/55759#zippy=%2Chide-your-channel-temporarily) if all content on a channel appears to be missing.
 
 ## Deleted
 
