@@ -14,6 +14,8 @@ This status indicates that the video was made private.
 
 Example: https://youtu.be/_oaaVJ2viZ8
 
+The video was made private. This could have been done in mass by [hiding the channel](https://support.google.com/youtube/answer/55759#zippy=%2Chide-your-channel-temporarily) if all content on a channel appears to be missing.
+
 ## Deleted
 
 These statuses indicate that the video was deleted.
@@ -24,11 +26,15 @@ These statuses indicate that the video was deleted.
 
 Example: https://youtu.be/3wbZA8SMB0Q
 
+The owner deleted the video themselves.
+
 2. This video has been removed for violating YouTube's Community Guidelines
 
 ![](https://i.imgur.com/tkbSF7B.png)
 
 Example: https://youtu.be/cGFX-azsj4I
+
+This could be the fallback for policy violations before the specific policy violated was stored.
 
 3. This video has been removed for violating YouTube's policy on {POLICY}
 
@@ -44,11 +50,15 @@ The full list of policies can be found [here](https://www.youtube.com/howyoutube
 
 Example: https://youtu.be/54Ihi0x8DiU
 
+[Terms of Service](https://www.youtube.com/t/terms).
+
 5. This video is no longer available because the uploader has closed their YouTube account.
 
 ![](https://i.imgur.com/i39UGxy.png)
 
 Example: https://youtu.be/GK0GwZKZiFQ
+
+The channel owner has [deleted their account](https://support.google.com/youtube/answer/55759#zippy=%2Cdelete-your-channel-permanently).
 
 6. This video is no longer available because the YouTube account associated with this video has been terminated. 
 
@@ -56,7 +66,7 @@ Example: https://youtu.be/GK0GwZKZiFQ
 
 Example: https://youtu.be/3eUqkTztEJU
 
-The channel could have been terminated for due to [community guidelines or copyright violations](https://support.google.com/youtube/answer/2802168?hl=en)
+The channel could have been terminated due to [community guidelines or copyright violations](https://support.google.com/youtube/answer/2802168?hl=en).
 
 7. This video is no longer available due to a copyright claim by {COMPANY} 
 
@@ -87,6 +97,10 @@ This means that the video was longer than 15 minutes before the channel owner en
 ### API
 
 However, despite the detailed explanations above, you do not get much from the YouTube API. At most you'll only be able to get `videoNotFound`.
+
+### Resources
+
+- [Troubleshoot video takedowns](https://support.google.com/youtube/answer/6395024)
 
 ## Playlist
 
