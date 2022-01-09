@@ -36,6 +36,8 @@ Example: https://youtu.be/cGFX-azsj4I
 
 Example: https://youtu.be/1ER67r8OCW8
 
+The full list of policies can be found [here](https://www.youtube.com/howyoutubeworks/policies/community-guidelines/).
+
 4. This video has been removed for violating YouTube's Terms of Service
 
 ![](https://i.imgur.com/zyHB8x0.png)
