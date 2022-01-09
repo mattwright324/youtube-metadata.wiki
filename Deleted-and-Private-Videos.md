@@ -66,6 +66,8 @@ Example: https://youtu.be/3d0v4I7-TFk
 
 Example: https://youtu.be/No3zciyIBQE
 
+I believe this is the fallback for older deleted videos before the specific reasons in the other examples.
+
 This also seems to appear for videoIds that do not exist yet or are even valid. Possibly this is the catch-all, if it doesn't have the detail to say one of the other messages this will return?
 
 9. This video was removed because it was too long
