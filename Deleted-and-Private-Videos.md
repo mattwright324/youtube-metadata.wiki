@@ -74,7 +74,7 @@ The channel could have been terminated due to [community guidelines or copyright
 
 Example: https://youtu.be/3d0v4I7-TFk
 
-Good ol' DMCA! 
+Good ol' DMCA be it valid or not. 
 
 8. This video isn't available anymore
 
