@@ -56,11 +56,15 @@ Example: https://youtu.be/GK0GwZKZiFQ
 
 Example: https://youtu.be/3eUqkTztEJU
 
+The channel could have been terminated for due to [community guidelines or copyright violations](https://support.google.com/youtube/answer/2802168?hl=en)
+
 7. This video is no longer available due to a copyright claim by {COMPANY} 
 
 ![](https://i.imgur.com/UILc7r4.png)
 
 Example: https://youtu.be/3d0v4I7-TFk
+
+Good ol' DMCA! 
 
 8. This video isn't available anymore
 
