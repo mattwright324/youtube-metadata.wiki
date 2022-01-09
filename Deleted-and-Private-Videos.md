@@ -76,6 +76,8 @@ This also seems to appear for videoIds that do not exist yet or are even valid. 
 
 Example: https://youtu.be/gh33c7z6GJw
 
+This means that the video was longer than 15 minutes before the channel owner enabled the setting that allows them to.
+
 ### API
 
 However, despite the detailed explanations above, you do not get much from the YouTube API. At most you'll only be able to get `videoNotFound`.
