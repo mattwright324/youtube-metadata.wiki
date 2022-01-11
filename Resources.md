@@ -18,3 +18,4 @@ Various resources related to YouTube metadata that may be helpful.
 - https://archive.org/help/wayback_api.php
 - https://archive.org/help/aboutsearch.htm
 - https://github.com/internetarchive/wayback/tree/master/wayback-cdx-server
+- https://www.youtube.com/feeds/videos.xml?channel_id=
