@@ -18,7 +18,7 @@ Aside from manual privating, this also could have been done in mass by [hiding t
 
 ## Deleted
 
-These statuses indicate that the video was deleted.
+These statuses indicate that the video was deleted. It also seems that some of the video examples I provided below, the status can change. At the time I created this page, the video had that specific status displayed.
 
 1. This video has been removed by the uploader
 
