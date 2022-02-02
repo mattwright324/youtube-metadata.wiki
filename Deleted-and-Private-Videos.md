@@ -13,7 +13,7 @@ This application provides pre-filled links and even queries Filmot for archived 
 - https://web.archive.org/web/*/https://www.youtube.com/watch?v={videoId} webpage archive
 - https://web.archive.org/web/2/http://wayback-fakeurl.archive.org/yt/{videoId} direct video archive
 
-Aside from googling and searching, these links are a good start to researching unavailable videos. Replace `{videoId}` or `{channelId}` with the id you are looking for or just submit the video to this application which does it for you.
+Aside from googling and searching, these links are a good start to researching unavailable videos. Replace `{videoId}` or `{channelId}` with the id you are looking for or just submit the video to this application which does it for you and provides additional search links.
 
 If Archive.org doesn't have the video archived there may at least be subtitles available from Filmot. Otherwise, if you really need to find something there are communities you could try reaching out to check if anyone had downloaded it:
 
