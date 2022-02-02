@@ -4,7 +4,7 @@ The way it is displayed has changed over the years, this is how it looks as of 2
 
 ## Researching
 
-There is often a good chance to reveal what a private and deleted was.
+There is often a good chance to reveal what a private and deleted video was.
 
 This application provides pre-filled links and even queries Filmot for archived metadata: https://mattw.io/youtube-metadata/
 
