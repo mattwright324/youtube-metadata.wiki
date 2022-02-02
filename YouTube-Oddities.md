@@ -33,7 +33,7 @@ The channel looks blank on the webpage and the API returns no information for it
 
 ### Channels with extremely long names
 
-The limit for channel titles as of today is [30 characters](https://developers.google.com/youtube/v3/docs/channels). However, this limit can be broken by [modifying client side validation in one of YouTube's features](https://youtu.be/iqMrGb0MaKY?t=284).
+The limit for channel titles as of today is [30 characters](https://developers.google.com/youtube/v3/docs/channels) or maybe even 50. However, this limit can be broken by [modifying client side validation in one of YouTube's features](https://youtu.be/iqMrGb0MaKY?t=284).
 
 https://www.youtube.com/channel/UChLNLQ6r-aGrIFWo_1A9tKQ (383 characters)
 
