@@ -14,6 +14,10 @@ This application provides pre-filled links and even queries Filmot for archived 
 
 Aside from googling and searching, these links are a good start to researching unavailable videos. Replace `{videoId}` with the id you are looking for or just submit the video to this application which does it for you.
 
+If Archive.org doesn't have the video archived there may at least be subtitles available from Filmot. Otherwise, if you really need to find something there are communities you could try reaching out to check if anyone had downloaded it:
+
+- https://www.reddit.com/r/YTdatahoarding/
+
 ## Private
 
 This status indicates that the video was made private.
