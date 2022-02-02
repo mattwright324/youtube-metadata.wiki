@@ -1,8 +1,18 @@
-How can you tell if a video is deleted or private? What statuses are there?
+How can you tell if a video is deleted or private? What statuses are there? How can I tell what the deleted or privated video was?
 
 The way it is displayed has changed over the years, this is how it looks as of 2022.
 
-When you visit a video directly...
+## Researching
+
+There is often a good chance to reveal what a private and deleted was.
+
+This application provides pre-filled links and even queries Filmot for archived metadata: https://mattw.io/youtube-metadata/
+
+- https://filmot.com/video/{videoId}
+- https://web.archive.org/web/*/https://www.youtube.com/watch?v={videoId}
+- https://web.archive.org/web/2/http://wayback-fakeurl.archive.org/yt/{videoId}
+
+Aside from googling and searching, these links are a good start to researching unavailable videos. Replace `{videoId}` with the id you are looking for or just submit the video to this application which does it for you.
 
 ## Private
 
