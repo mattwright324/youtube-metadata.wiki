@@ -1,4 +1,4 @@
-How can you tell if a video is deleted or private? What statuses are there? How can I tell what the deleted or privated video was?
+How can you tell if a video is deleted or private? What statuses are there? How can you tell what the deleted or privated video was?
 
 The way it is displayed has changed over the years, this is how it looks as of 2022.
 
