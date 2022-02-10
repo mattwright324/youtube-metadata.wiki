@@ -70,3 +70,5 @@ Custom channel urls are not directly queryable in the API.
 
 However, you can create a workaround that is described in more detail in [issue #1](https://github.com/mattwright324/youtube-metadata/issues/1).
 Basically you can match up the url value with a `customUrl` property on channels.
+
+You may also workaround by grabbing the channel webpage and extracting the meta og:url property. In client side JS, a cors proxy is required to do this.
