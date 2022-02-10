@@ -31,7 +31,7 @@ There is an undocumented limit for search results. Despite the total results bei
 }
 ```
 
-### Limit for playlistItems.list
+### Limits for playlists/playlistItems.list
 
 There is an undocumented limit of 20,000 videos you can retrieve from any playlist (channel uploads and otherwise) with a YouTube API key. This doesn't mean that channels can't upload more than 20k videos, it means you just can't retrieve more than 20k via the api. For example, the CNN channel has more than 150k videos.
 
