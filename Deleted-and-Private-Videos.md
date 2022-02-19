@@ -18,6 +18,7 @@ Aside from googling and searching, these links are a good start to researching u
 If Archive.org doesn't have the video archived there may at least be subtitles available from Filmot. Otherwise, if you really need to find something there are communities you could try reaching out to check if anyone had downloaded it:
 
 - https://www.reddit.com/r/YTdatahoarding/
+- https://wiki.archiveteam.org/index.php/YouTube
 
 ## Private
 
