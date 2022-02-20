@@ -210,3 +210,9 @@ https://youtu.be/JlP-8JiKOS8
     "duration": "P66DT7H29M32S"
 }
 ```
+
+### Various playlists
+
+There are a ton of different playlist ids formats for different purposes with varying degrees of functionality. This page documents it all:
+
+https://wiki.archiveteam.org/index.php/YouTube/Technical_details#Playlists
