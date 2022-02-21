@@ -219,7 +219,7 @@ https://wiki.archiveteam.org/index.php/YouTube/Technical_details#Playlists
 
 ### Custom channel doesn't work
 
-Sometimes the `/c/` url doesn't work but the `/` url does. Usually both urls work for a custom value and it is unclear why this happens. Unknown if the can be broken the other way around.
+Sometimes the `/c/` url doesn't work but the `/` url does. Usually both urls work for a custom value and it is unclear why this happens. Unknown if it can be broken the other way around.
 
 - https://www.youtube.com/sbtv works
 - https://www.youtube.com/c/sbtv 404
