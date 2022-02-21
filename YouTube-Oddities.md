@@ -216,3 +216,20 @@ https://youtu.be/JlP-8JiKOS8
 There are a ton of different playlist ids formats for different purposes with varying degrees of functionality. This page documents it all:
 
 https://wiki.archiveteam.org/index.php/YouTube/Technical_details#Playlists
+
+### Custom channel doesn't work
+
+Sometimes the `/c/` url doesn't work but the `/` url does. Usually both urls work for a custom value and it is unclear why this happens. Unknown if the can be broken the other way around.
+
+- https://www.youtube.com/sbtv works
+- https://www.youtube.com/c/sbtv 404
+
+### Custom channels and special paths
+
+A quirk with the path recognition, case sensitivity, and custom channels. As long as it matches the lowercase `watch` it will work like a normal video url. However, when changing the case of `watch` to anything else it will resolve to a channel with that custom value.
+
+- https://www.youtube.com/watch no v param redirects to homepage
+- https://www.youtube.com/Watch channel
+- https://www.youtube.com/WATCH channel
+- https://www.youtube.com/wAtcH channel
+- https://www.youtube.com/c/watch channel
