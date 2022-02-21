@@ -224,6 +224,11 @@ Sometimes the `/c/` url doesn't work but the `/` url does. Usually both urls wor
 - https://www.youtube.com/sbtv works
 - https://www.youtube.com/c/sbtv 404
 
+However, this channel actually has a different custom value according the the YouTube API. When using that value both url patterns work. It isn't clear how the `sbtv` url was obtained or setup.
+
+- https://www.youtube.com/smokeybarz
+- https://www.youtube.com/c/smokeybarz
+
 ### Custom channels and special paths
 
 A quirk with the path recognition, case sensitivity, and custom channels. As long as it matches the lowercase `watch` it will work like a normal video url. However, when changing the case of `watch` to anything else it will resolve to a channel with that custom value.
