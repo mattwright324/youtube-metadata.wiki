@@ -132,9 +132,17 @@ A livestream from [a channel under 1000 subscribers](https://support.google.com/
 
 ![](https://i.imgur.com/dN0nOIX.png)
 
-Example: https://youtu.be/V2Afni3S-ok, https://youtu.be/JlP-8JiKOS8
+Example: https://youtu.be/V2Afni3S-ok
 
-A livestream that was too long (or too large in filesize) to be processed. In the examples above, the livestreams were 100 days and 66 days respectively.
+A livestream that was too long (or too large in filesize) to be processed. In the example above, the livestream was 100 days long.
+
+3. The live stream recording is not available
+
+![](https://i.imgur.com/1INGCL5.png)
+
+Example: https://youtu.be/JlP-8JiKOS8
+
+A similar case where the livestream was too long. In the example above, the livestream was 66 days long.
 
 ## Playlist
 
