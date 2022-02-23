@@ -118,6 +118,24 @@ However, despite the detailed explanations above, you do not get much from the Y
 
 - [Troubleshoot video takedowns](https://support.google.com/youtube/answer/6395024)
 
+## Other statuses
+
+These are statuses other than deleted and private that you may encounter. Usually with these you can still view the comments, see the description, and interact but just not view the video itself. These can also be queried in the API.
+
+1. This video is popular! Due to limited creator history, we're limiting the number of viewers. Subscribe to this channel to help this creator reach a broader audience.
+
+![](https://i.imgur.com/2QaVp8s.png)
+
+A livestream from [a channel under 1000 subscribers](https://support.google.com/youtube/answer/9228390).
+
+2. This video is unavailable on this device
+
+![](https://i.imgur.com/dN0nOIX.png)
+
+Example: https://youtu.be/V2Afni3S-ok, https://youtu.be/JlP-8JiKOS8
+
+A livestream that was too long (or too large in filesize) to be processed. In the examples above, the livestreams were 100 days and 66 days respectively.
+
 ## Playlist
 
 You can also determine the status of a video that are in playlists. However, it had to be added to the playlist before it was made unavailable unless it was the video owner. Creators can put their own private videos into their own created playlists.
