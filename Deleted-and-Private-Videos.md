@@ -164,7 +164,7 @@ You can also determine the status of a video that are in playlists. However, it 
 
 ### API
 
-Fortunately you can determine if a video was private vs deleted by the title and lack of videoOwnerChannelId from `playlistItems.list` given it was already in a playlist. You cannot add a currently unavailable video to an existing playlist.
+Fortunately you can determine if a video was private vs deleted by the title and lack of videoOwnerChannelId from `playlistItems.list` given it was already in a playlist. You cannot add a currently unavailable video to an existing playlist. Note that the channelTitle will also change to the creator of the playlist that added it instead of the original video author.
 
 ```json
 {
