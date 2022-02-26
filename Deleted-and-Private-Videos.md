@@ -1,4 +1,9 @@
-How can you tell if a video is deleted or private? What all unavailable statuses are there and what do they mean? How can you recover or research a private, deleted, or unavailable video? 
+- How can you tell if a video is deleted or private? 
+- What all unavailable statuses are there and what do they mean? 
+- How can you recover or research a private, deleted, or unavailable video? 
+- How can find videos from a channel that got taken down?
+
+This page aims to assist with many of these questions.
 
 ## Researching
 
