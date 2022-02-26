@@ -87,7 +87,7 @@ Example: https://youtu.be/3eUqkTztEJU
 
 The channel could have been terminated due to [community guidelines or copyright violations](https://support.google.com/youtube/answer/2802168?hl=en).
 
-7. This video is no longer available due to a copyright claim by {COMPANY} 
+7. This video is no longer available due to a copyright claim by {ENTITY} 
 
 ![](https://i.imgur.com/UILc7r4.png)
 
@@ -147,7 +147,7 @@ Example: https://youtu.be/JlP-8JiKOS8
 
 A similar case where the livestream was too long. In the example above, the livestream was 66 days long.
 
-4. This video contains content from {COMPANY}, who has blocked it from display on this website of application Watch on YouTube
+4. This video contains content from {ENTITY}, who has blocked it from display on this website of application Watch on YouTube
 
 ![Seen in Discord embed](https://i.imgur.com/7Mv2NSW.png)
 
