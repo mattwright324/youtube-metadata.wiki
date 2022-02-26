@@ -55,13 +55,15 @@ Example: https://youtu.be/cGFX-azsj4I
 
 This could be the fallback for policy violations before the specific policy violated was stored.
 
+[Community Guidelines](https://www.youtube.com/howyoutubeworks/policies/community-guidelines/)
+
 3. This video has been removed for violating YouTube's policy on {POLICY}
 
 ![](https://i.imgur.com/geabscL.png)
 
 Example: https://youtu.be/1ER67r8OCW8
 
-The full list of policies can be found [here](https://www.youtube.com/howyoutubeworks/policies/community-guidelines/).
+The full list of policies can be found [here](https://www.youtube.com/howyoutubeworks/policies/community-guidelines/). Learn more links to the specific answer link in this list relevance to the topic in the message. 
 
 4. This video has been removed for violating YouTube's Terms of Service
 
