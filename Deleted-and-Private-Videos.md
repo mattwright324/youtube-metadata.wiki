@@ -148,7 +148,7 @@ A similar case where the livestream was too long. In the example above, the live
 
 ![Seen in Discord embed](https://i.imgur.com/7Mv2NSW.png)
 
-The video cannot be played on the given website or application (third party) and must be watched on YouTube. Message above seen from a Discord embed.
+The video cannot be played on the given website or application (third party) and must be watched on YouTube. Screenshot above seen from a Discord embed.
 
 ## Playlist
 
