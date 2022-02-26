@@ -144,6 +144,12 @@ Example: https://youtu.be/JlP-8JiKOS8
 
 A similar case where the livestream was too long. In the example above, the livestream was 66 days long.
 
+4. This video contains content from {COMPANY}, who has blocked it from display on this website of application Watch on YouTube
+
+![Seen in Discord embed](https://i.imgur.com/7Mv2NSW.png)
+
+The video cannot be played on the given website or application (third party) and must be watched on YouTube. Message above seen from a Discord embed.
+
 ## Playlist
 
 You can also determine the status of a video that are in playlists. However, it had to be added to the playlist before it was made unavailable unless it was the video owner. Creators can put their own private videos into their own created playlists.
