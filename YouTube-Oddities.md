@@ -250,4 +250,6 @@ The video displayed is unlisted and titled `YouTube is not currently available o
 
 - https://youtu.be/9xp1XWmJ_Wo
 
+Its unclear why it does this but it seems to be related to [old devices, playlists, and malformed urls](https://www.gamerevolution.com/guides/676321-youtube-is-not-available-on-this-device-error-fix).
+
 <img src="https://i.imgur.com/YnEooud.png" width="400px">
