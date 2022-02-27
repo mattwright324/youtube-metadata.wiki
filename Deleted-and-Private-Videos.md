@@ -155,6 +155,22 @@ A similar case where the livestream was too long. In the example above, the live
 
 The video cannot be played on the given website or application (third party) and must be watched on YouTube. Screenshot above seen from a Discord embed.
 
+5. This video contains content from {ENTITY}, who has blocked it on copyright grounds.
+
+![](https://i.imgur.com/r3WYphc.png)
+
+Example: https://youtu.be/DRhvxupGhwY (blocked worldwide)
+
+The video has been region blocked worldwide (249 countries) and cannot be viewed anywhere.
+
+6. This video contains content from {ENTITY}, who has blocked it in your country on copyright grounds.
+
+![](https://i.imgur.com/O0Vn6u6.png)
+
+Example: https://youtu.be/cwyEdMo9r6E (blocked in US and CA)
+
+The video has been region blocked in some of the world and can be viewed with a VPN in the allowed countries.
+
 ## Playlist
 
 You can also determine the status of a video that are in playlists. However, it had to be added to the playlist before it was made unavailable unless it was the video owner. Creators can put their own private videos into their own created playlists.
