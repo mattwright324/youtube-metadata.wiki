@@ -241,11 +241,13 @@ A quirk with the path recognition, case sensitivity, and custom channels. As lon
 
 ### New tab without without a videoId
 
-Another quick related to the watch url, when navigating to these directly it will redirect to the homepage. However, if you middle click to open it as a new tab in your browser it will instead show a video without its id in the url.
+Another quirk related to the watch url, when navigating to these directly (copy, paste, enter) without a video id it will redirect to the homepage. However, if you middle click to open it as a new tab in your browser it will instead show a video without its id in the url.
 
 - https://www.youtube.com/watch
 - https://www.youtube.com/watch?v=
 
-The video displayed is titled `YouTube is not currently available on this device.` and its actual url/id is the following:
+The video displayed is unlisted and titled `YouTube is not currently available on this device.` and its actual url/id is the following:
 
 - https://youtu.be/9xp1XWmJ_Wo
+
+<img src="https://i.imgur.com/YnEooud.png" width="400px">
