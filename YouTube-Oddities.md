@@ -217,7 +217,7 @@ There are a ton of different playlist ids formats for different purposes with va
 
 https://wiki.archiveteam.org/index.php/YouTube/Technical_details#Playlists
 
-### Custom channel doesn't work
+### Custom channel partially doesn't work / extra custom channel value
 
 Sometimes the `/c/` url doesn't work but the `/` url does. Usually both urls work for a custom value and it is unclear why this happens. Unknown if it can be broken the other way around.
 
