@@ -171,6 +171,14 @@ Example: https://youtu.be/cwyEdMo9r6E (blocked in US and CA)
 
 The video has been region blocked in some of the world and can be viewed with a VPN in the allowed countries.
 
+7. This video is not available in your country.
+
+![](https://i.imgur.com/rwq2TK6.png)
+
+Example: https://youtu.be/NcVGusovzEo (blocked by YouTube)
+
+This seems to be a different region blocked case where it is by YouTube directly as no entity is mentioned. In the example above, this is [due to the Ukraine Russia conflict](https://www.theverge.com/2022/3/11/22972911/youtube-rt-russian-sputnik-block-state-media-globally) and was from the Russian channel RT.
+
 ## Playlist
 
 You can also determine the status of a video that are in playlists. However, it had to be added to the playlist before it was made unavailable unless it was the video owner. Creators can put their own private videos into their own created playlists.
