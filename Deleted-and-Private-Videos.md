@@ -12,9 +12,10 @@ There is often a good chance to reveal what a private and deleted video was. Thi
 This application provides pre-filled links and even queries Filmot for archived metadata: https://mattw.io/youtube-metadata/
 
 - https://filmot.com/video/{videoId} channel, title, stats, subtitles may be available
-- https://filmot.com/channel/{channelId} unavailable videos will have the error thumbnail
 - https://web.archive.org/web/*/https://www.youtube.com/watch?v={videoId} webpage archive
 - https://web.archive.org/web/2/http://wayback-fakeurl.archive.org/yt/{videoId} direct video archive
+- https://filmot.com/channel/{channelId} unavailable videos will have the error thumbnail
+- https://socialblade.com/youtube/channel/{channelId} some general data, statistics
 
 Aside from googling and searching every data point, these links are a good start to researching unavailable videos. Replace `{videoId}` or `{channelId}` with the id you are looking for or just submit the video to this application which does it for you and provides additional search links.
 
