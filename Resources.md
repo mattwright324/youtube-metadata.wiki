@@ -13,6 +13,7 @@ Various resources related to YouTube metadata that may be helpful.
 - https://github.com/yt-dlp/yt-dlp
 - https://github.com/ytdl-org/youtube-dl
 - https://github.com/tombulled/innertube
+- https://github.com/LuanRT/YouTube.js
 - https://vancedapp.com/
 - https://archive.org
 - https://archive.org/help/wayback_api.php
