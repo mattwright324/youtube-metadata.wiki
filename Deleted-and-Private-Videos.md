@@ -23,6 +23,7 @@ If Archive.org doesn't have the video archived there may at least be subtitles a
 
 - https://www.reddit.com/r/YTdatahoarding/
 - https://wiki.archiveteam.org/index.php/YouTube
+- https://www.reddit.com/r/DataHoarder/
 
 ## Private
 
