@@ -1,4 +1,4 @@
-Various resources related to YouTube metadata that may be helpful.
+Various resources directly and indirectly related to YouTube metadata that may be helpful.
 
 - https://wiki.archiveteam.org/index.php/YouTube
 - https://wiki.archiveteam.org/index.php/YouTube/Technical_details
@@ -9,12 +9,14 @@ Various resources related to YouTube metadata that may be helpful.
 - https://developers.google.com/youtube/v3/docs
 - https://developers.google.com/youtube/v3/revision_history
 - https://socialblade.com/
+- https://www.reddit.com/r/DataHoarder/
 - https://www.reddit.com/r/YTdatahoarding/
 - https://github.com/yt-dlp/yt-dlp
 - https://github.com/ytdl-org/youtube-dl
 - https://github.com/tombulled/innertube
 - https://github.com/LuanRT/YouTube.js
 - https://vancedapp.com/
+- https://newpipe.net/
 - https://archive.org
 - https://archive.org/help/wayback_api.php
 - https://archive.org/help/aboutsearch.htm
