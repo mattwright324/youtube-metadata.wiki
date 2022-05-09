@@ -14,7 +14,7 @@ This application provides pre-filled links and even queries Filmot for archived 
 - https://filmot.com/video/{videoId} channel, title, stats, subtitles may be available
 - https://web.archive.org/web/*/https://www.youtube.com/watch?v={videoId} webpage archive
 - https://web.archive.org/web/2/http://wayback-fakeurl.archive.org/yt/{videoId} direct video archive (wayback header)
-- https://web.archive.org/web/2oe_/http://wayback-fakeurl.archive.org/yt/{videoId} direct video archive
+- https://web.archive.org/web/2oe_/http://wayback-fakeurl.archive.org/yt/{videoId} direct video archive (raw video, no wayback header)
 - https://filmot.com/channel/{channelId} unavailable videos will have the error thumbnail
 - https://socialblade.com/youtube/channel/{channelId} some general data, statistics
 
