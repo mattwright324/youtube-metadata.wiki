@@ -182,6 +182,16 @@ Example: https://youtu.be/NcVGusovzEo (blocked by YouTube)
 
 This seems to be a different region blocked case where it is by YouTube directly as no entity is mentioned. In the example above, this is [due to the Ukraine Russia conflict](https://www.theverge.com/2022/3/11/22972911/youtube-rt-russian-sputnik-block-state-media-globally) and was from the Russian channel RT.
 
+8. Playback on other websites has been disabled by the video owner
+
+![](https://i.imgur.com/Yw2halt.png)
+
+When the video owner disabled the `Allow embedding` option on the video. Screenshot above seen from a discord embed.
+
+![](https://i.imgur.com/wVoQIXx.png)
+
+[Learn More](https://support.google.com/youtube/answer/171780)
+
 ## Playlist
 
 You can also determine the status of a video that are in playlists. However, it had to be added to the playlist before it was made unavailable unless it was the video owner. Creators can put their own private videos into their own created playlists.
