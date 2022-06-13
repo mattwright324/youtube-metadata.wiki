@@ -23,6 +23,7 @@ Various resources directly and indirectly related to YouTube metadata that may b
 - https://archive.org/help/wayback_api.php
 - https://archive.org/help/aboutsearch.htm
 - https://github.com/internetarchive/wayback/tree/master/wayback-cdx-server
-- https://www.youtube.com/feeds/videos.xml?channel_id=
+- https://www.youtube.com/feeds/videos.xml?channel_id={channelId}
 - https://gist.github.com/stpe/2951130dfc8f1d0d1a2ad736bef3b703 (topic ids)
 - https://webapps.stackexchange.com/a/106340/228860 (temporary playlists, no account required)
+- https://www.youtube.com/oembed?format=json&url=https://youtu.be/{videoId}
