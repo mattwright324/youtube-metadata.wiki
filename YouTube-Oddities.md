@@ -254,7 +254,7 @@ Its unclear why it does this but it seems to be related to [old devices, playlis
 
 <img src="https://i.imgur.com/YnEooud.png" width="400px">
 
-## Channel URL redirect to video instead of channel
+### Channel URL redirect to video instead of channel
 
 Fairly recently spreading thing from YouTube comments where someone tells you to remove the `h` or `c` in `watch` on the current video you are watching.
 
