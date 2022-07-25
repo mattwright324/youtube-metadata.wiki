@@ -253,3 +253,18 @@ The video displayed is unlisted and titled `YouTube is not currently available o
 Its unclear why it does this but it seems to be related to [old devices, playlists, and malformed urls](https://www.gamerevolution.com/guides/676321-youtube-is-not-available-on-this-device-error-fix).
 
 <img src="https://i.imgur.com/YnEooud.png" width="400px">
+
+## Channel URL redirect to video instead of channel
+
+Fairly recently spreading thing from YouTube comments where someone tells you to remove the `h` or `c` in `watch` on the current video you are watching.
+
+- https://www.youtube.com/watc?v=videoId
+- https://www.youtube.com/wath?v=videoId
+
+The link then redirects you to a video by 666.
+
+Speculation for how this works below:
+
+- [Wayback archived video](https://web.archive.org/web/2oe_/http://wayback-fakeurl.archive.org/yt/2PPjrIGunvc) fake?
+- [Reddit comment explanation 1](https://www.reddit.com/r/InternetMysteries/comments/us4bcv/comment/i91xa30/?utm_source=reddit&utm_medium=web2x&context=3)
+- [Reddit comment explanation 2](https://www.reddit.com/r/InternetMysteries/comments/w08a0b/comment/igl5y91/?utm_source=reddit&utm_medium=web2x&context=3)
