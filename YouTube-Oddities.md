@@ -268,3 +268,4 @@ Speculation for how this works below:
 - [Wayback archived video](https://web.archive.org/web/2oe_/http://wayback-fakeurl.archive.org/yt/2PPjrIGunvc) real?
 - [Reddit comment explanation 1](https://www.reddit.com/r/InternetMysteries/comments/us4bcv/comment/i91xa30/?utm_source=reddit&utm_medium=web2x&context=3)
 - [Reddit comment explanation 2](https://www.reddit.com/r/InternetMysteries/comments/w08a0b/comment/igl5y91/?utm_source=reddit&utm_medium=web2x&context=3)
+ 
