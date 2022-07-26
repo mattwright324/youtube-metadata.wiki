@@ -192,6 +192,14 @@ When the video owner disabled the `Allow embedding` option on the video. Screens
 
 [Learn More](https://support.google.com/youtube/answer/171780)
 
+9. The uploader has not made this video available in your country
+
+![](https://i.imgur.com/V2Dhkq7.png)
+
+Example: https://youtu.be/sJL6WA-aGkQ (JP only)
+
+The [channel themselves can restrict the video](https://support.google.com/youtube/answer/6303378?hl=en) in some circumstances.
+
 ## Playlist
 
 You can also determine the status of a video that are in playlists. However, it had to be added to the playlist before it was made unavailable unless it was the video owner. Creators can put their own private videos into their own created playlists.
