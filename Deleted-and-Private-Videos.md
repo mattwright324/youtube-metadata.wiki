@@ -200,6 +200,18 @@ Example: https://youtu.be/sJL6WA-aGkQ (JP only)
 
 The [channel themselves can restrict the video](https://support.google.com/youtube/answer/6303378?hl=en) in some circumstances.
 
+10. Members-only content This video is available to this channel's members on level: {LEVEL}. Join this channel to get access to members-only content and other exclusive perks.
+
+![](https://i.imgur.com/GYLaPlW.png)
+
+Example: https://youtu.be/LZwS6hZmqL8
+
+Must join the particular level associated with the channel by purchasing the monthly amount through the join button.
+
+![](https://i.imgur.com/JyMzO1u.png)
+
+Screenshot example of the join window for this particular channel [here](https://i.imgur.com/hUCwGMS.png).
+
 ## Playlist
 
 You can also determine the status of a video that are in playlists. However, it had to be added to the playlist before it was made unavailable unless it was the video owner. Creators can put their own private videos into their own created playlists.
