@@ -269,3 +269,16 @@ Speculation for how this works below:
 - [Reddit comment explanation 1](https://www.reddit.com/r/InternetMysteries/comments/us4bcv/comment/i91xa30/?utm_source=reddit&utm_medium=web2x&context=3)
 - [Reddit comment explanation 2](https://www.reddit.com/r/InternetMysteries/comments/w08a0b/comment/igl5y91/?utm_source=reddit&utm_medium=web2x&context=3)
  
+### Strange channels
+
+Channels that seem to be broken/glitched in weird ways demonstrated by this video.
+
+- https://www.youtube.com/watch?v=LXpfZAllrSY
+
+Channels:
+
+- https://www.youtube.com/c/wathc/channels
+- https://www.youtube.com/channel/UCsyvpDLOFCOgWQbU0RaxtUg
+- https://www.youtube.com/channel/UCsxspHPF7c9Wq2tIUKqnYEA
+- https://www.youtube.com/c/diging/featured
+
