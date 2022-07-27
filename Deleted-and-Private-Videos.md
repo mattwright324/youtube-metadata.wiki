@@ -212,6 +212,12 @@ Must join the particular level associated with the channel by purchasing the mon
 
 Screenshot example of the join window for this particular channel [here](https://i.imgur.com/hUCwGMS.png).
 
+11. The following content may contain suicide or self harm topics. Viewer discretion is advised.
+
+![](https://i.imgur.com/PQjvWcu.png)
+
+[Learn more](https://support.google.com/youtube/answer/2802245?hl=en)
+
 ## Playlist
 
 You can also determine the status of a video that are in playlists. However, it had to be added to the playlist before it was made unavailable unless it was the video owner. Creators can put their own private videos into their own created playlists.
