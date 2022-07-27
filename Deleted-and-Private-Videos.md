@@ -218,7 +218,7 @@ Screenshot example of the join window for this particular channel [here](https:/
 
 Example: https://youtu.be/v6yg4ImnYwA
 
-[Learn more](https://support.google.com/youtube/answer/2802245?hl=en)
+[Learn more](https://support.google.com/youtube/answer/2802245?hl=en). Note, this message appears to be separate from any age restrictions. 
 
 12. This video is not available
 
