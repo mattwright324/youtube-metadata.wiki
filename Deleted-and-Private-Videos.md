@@ -236,6 +236,12 @@ Example: https://youtu.be/6Eazjg3BTPc
 
 If you are not signed in and the video is age restricted.
 
+14. Sorry, this content is age restricted.
+
+![](https://i.imgur.com/YeSRm7t.png)
+
+If you are signed in and the account age is not old enough for the age restriction.
+
 ## Playlist
 
 You can also determine the status of a video that are in playlists. However, it had to be added to the playlist before it was made unavailable unless it was the video owner. Creators can put their own private videos into their own created playlists.
