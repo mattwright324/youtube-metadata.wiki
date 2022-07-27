@@ -228,6 +228,14 @@ Example: https://youtu.be/0J3ClVWMCR4
 
 In the example above, the video was blocked worldwide but did not have the usual message for that scenario shown in this wiki. Unclear if this message is a fallback if the entity name is missing for the worldwide block or some other reason.
 
+13. Sign in to confirm your age This video may be inappropriate for some users.
+
+![](https://i.imgur.com/r4ADzZi.png)
+
+Example: https://youtu.be/6Eazjg3BTPc
+
+If you are not signed in and the video is age restricted.
+
 ## Playlist
 
 You can also determine the status of a video that are in playlists. However, it had to be added to the playlist before it was made unavailable unless it was the video owner. Creators can put their own private videos into their own created playlists.
