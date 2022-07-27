@@ -282,3 +282,8 @@ Channels:
 - https://www.youtube.com/channel/UCsxspHPF7c9Wq2tIUKqnYEA
 - https://www.youtube.com/c/diging/featured
 
+### Video that won't play
+
+A very early YouTube video, 2005, that will not play and always gives an error.
+
+- https://www.youtube.com/watch?v=Zo3y1KIyAls
