@@ -216,7 +216,17 @@ Screenshot example of the join window for this particular channel [here](https:/
 
 ![](https://i.imgur.com/PQjvWcu.png)
 
+Example: https://youtu.be/v6yg4ImnYwA
+
 [Learn more](https://support.google.com/youtube/answer/2802245?hl=en)
+
+12. This video is not available
+
+![](https://i.imgur.com/sAkSvka.png)
+
+Example: https://youtu.be/0J3ClVWMCR4
+
+In the example above, the video was blocked worldwide but did not have the usual message for that scenario shown in this wiki. Unclear if this message is a fallback if the entity name is missing for the worldwide block or some other reason.
 
 ## Playlist
 
