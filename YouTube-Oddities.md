@@ -287,3 +287,9 @@ Channels:
 A very early YouTube video, 2005, that will not play and always gives an error.
 
 - https://www.youtube.com/watch?v=Zo3y1KIyAls
+
+### Video that was corrupted by YouTube
+
+A very early YouTube video, 2006, that no longer looks like it should and shows washed out changing color nothing like the original (which was reuploaded and linked in the comments).
+
+- https://www.youtube.com/watch?v=VNP-poEdf8M
