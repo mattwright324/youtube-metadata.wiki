@@ -293,3 +293,13 @@ A very early YouTube video, 2005, that will not play and always gives an error.
 A very early YouTube video, 2006, that no longer looks like it should and shows washed out changing color nothing like the original (which was reuploaded and linked in the comments).
 
 - https://www.youtube.com/watch?v=VNP-poEdf8M
+
+### Video with the best video id
+
+A video that "won the lottery" in having one of the most funny video ids possible. There are plenty of URLs with words or leetspeak words in them though some are very much better than others.
+
+- https://www.youtube.com/watch?v=CUMCUM--gaY
+
+This video above was found in this playlist of funny, nice, and interesting video ids.
+
+- https://www.youtube.com/playlist?list=PLbJTMy_JZKev4SzxM85Xv4Qn4A3SgW1Z9
