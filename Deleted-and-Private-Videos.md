@@ -12,6 +12,7 @@ There is often a good chance to reveal what a private and deleted video was. Thi
 This application provides pre-filled links and even queries Filmot for archived metadata: https://mattw.io/youtube-metadata/
 
 - https://filmot.com/video/{videoId} channel, title, stats, subtitles may be available
+- https://ghostarchive.org/varchive/{videoId} video and some metadata
 - https://web.archive.org/web/*/https://www.youtube.com/watch?v={videoId} webpage archive
 - https://web.archive.org/web/2/http://wayback-fakeurl.archive.org/yt/{videoId} direct video archive (wayback header)
 - https://web.archive.org/web/2oe_/http://wayback-fakeurl.archive.org/yt/{videoId} direct video archive (raw video, no wayback header)
