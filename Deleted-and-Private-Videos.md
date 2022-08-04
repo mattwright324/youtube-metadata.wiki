@@ -217,7 +217,7 @@ Screenshot example of the join window for this particular channel [here](https:/
 
 ![](https://i.imgur.com/PQjvWcu.png)
 
-Example: https://youtu.be/v6yg4ImnYwA
+Example: https://youtu.be/v6yg4ImnYwA, https://youtu.be/wU9Daiu5XoM
 
 [Learn more](https://support.google.com/youtube/answer/2802245?hl=en). Note, this message appears to be separate from any age restrictions. 
 
