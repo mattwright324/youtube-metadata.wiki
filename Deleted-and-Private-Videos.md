@@ -25,6 +25,8 @@ If Archive.org doesn't have the video archived there may at least be subtitles a
 
 - https://www.reddit.com/r/YTdatahoarding/
 - https://wiki.archiveteam.org/index.php/YouTube
+    - IRC [#youtubearchive](https://webirc.hackint.org/#irc://irc.hackint.org/youtubearchive) (on hackint)
+    - IRC [#down-the-tube](https://webirc.hackint.org/#irc://irc.hackint.org/down-the-tube) (on hackint)
 - https://www.reddit.com/r/DataHoarder/
 
 ## Private
