@@ -303,3 +303,11 @@ A video that "won the lottery" in having one of the most funny video ids possibl
 This video above was found in this playlist of funny, nice, and interesting video ids.
 
 - https://www.youtube.com/playlist?list=PLbJTMy_JZKev4SzxM85Xv4Qn4A3SgW1Z9
+
+### Alternative client video
+
+Sometimes when using an alternative YouTube client, the following video will be returned instead of the actual video.
+
+- https://www.youtube.com/watch?v=aQvGIIdgFDM
+
+The following content is not available on this app. Watch this content on the latest version of YouTube.
