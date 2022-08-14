@@ -29,3 +29,4 @@ Various resources directly and indirectly related to YouTube metadata that may b
 - https://www.youtube.com/oembed?format=json&url=https://youtu.be/{videoId}
 - https://ghostarchive.org/
 - https://findyoutubevideo.thetechrobo.ca/
+- https://ytgrep.com/
