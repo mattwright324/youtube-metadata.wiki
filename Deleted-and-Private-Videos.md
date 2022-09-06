@@ -227,7 +227,7 @@ Example: https://youtu.be/v6yg4ImnYwA, https://youtu.be/wU9Daiu5XoM
 
 ![](https://i.imgur.com/sAkSvka.png)
 
-Example: https://youtu.be/0J3ClVWMCR4
+Example: https://youtu.be/0J3ClVWMCR4, https://youtu.be/IlZ1ZYods2w
 
 In the example above, the video was blocked worldwide but did not have the usual message for that scenario shown in this wiki. Unclear if this message is a fallback if the entity name is missing for the worldwide block or some other reason.
 
