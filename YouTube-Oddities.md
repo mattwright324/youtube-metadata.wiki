@@ -191,25 +191,17 @@ Gaming topics:
 
 ### This video is unavailable on this device
 
-https://www.youtube.com/watch?v=V2Afni3S-ok
+Also...
+- We're processing this video. Check back later.
+- This live stream recording is not available.
 
 The actual video is not playable because it is too long. You can still query in the API and view comments. It is not deleted or made private.
 
 The most likely reason for this video in particular is that it is over 3 months long or 100 days.
 
-```json
-{
-    "duration": "P100DT15H6M19S"
-}
-```
-
-https://youtu.be/JlP-8JiKOS8
-
-```json
-{
-    "duration": "P66DT7H29M32S"
-}
-```
+- https://youtu.be/s6V8ZpLfD-c `P109DT20H12M6S` or 3 months 17 days 20h 12m 6s
+- https://youtu.be/V2Afni3S-ok `P100DT15H6M19S` or 3 months 8 days 15h 6m 19s
+- https://youtu.be/JlP-8JiKOS8 `P66DT7H29M32S` or 2 months 5 days 7h 29m 32s
 
 ### Various playlists
 
