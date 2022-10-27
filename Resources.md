@@ -30,3 +30,4 @@ Various resources directly and indirectly related to YouTube metadata that may b
 - https://ghostarchive.org/
 - https://findyoutubevideo.thetechrobo.ca/
 - https://ytgrep.com/
+- http://www.youtube.com/watch_videos?video_ids={commaSeparatedVideoIds}
