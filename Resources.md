@@ -31,3 +31,4 @@ Various resources directly and indirectly related to YouTube metadata that may b
 - https://ghostarchive.org/
 - https://findyoutubevideo.thetechrobo.ca/
 - https://ytgrep.com/
+- http://www.scarletdevil.org/youtube/ (metadata archive, touhou/doujin video specific)
