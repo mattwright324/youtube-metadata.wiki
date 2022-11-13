@@ -32,3 +32,5 @@ Various resources directly and indirectly related to YouTube metadata that may b
 - https://findyoutubevideo.thetechrobo.ca/
 - https://ytgrep.com/
 - http://www.scarletdevil.org/youtube/ (metadata archive, touhou/doujin video specific)
+- http://finnrepo.a2hosted.com/YTPMV_Database/
+- http://finnrepo.a2hosted.com/YTPMV_Database/results.html?uploader_id={channelId}
