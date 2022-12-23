@@ -34,3 +34,5 @@ Various resources directly and indirectly related to YouTube metadata that may b
 - http://www.scarletdevil.org/youtube/ (metadata archive, touhou/doujin video specific)
 - http://finnrepo.a2hosted.com/YTPMV_Database/
 - http://finnrepo.a2hosted.com/YTPMV_Database/results.html?uploader_id={channelId}
+- https://sponsor.ajay.app/
+- https://wiki.sponsor.ajay.app/w/API_Docs
