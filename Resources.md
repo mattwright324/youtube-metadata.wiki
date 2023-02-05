@@ -36,3 +36,4 @@ Various resources directly and indirectly related to YouTube metadata that may b
 - http://finnrepo.a2hosted.com/YTPMV_Database/results.html?uploader_id={channelId}
 - https://sponsor.ajay.app/
 - https://wiki.sponsor.ajay.app/w/API_Docs
+- https://github.com/arcusmaximus/YTSubConverter
