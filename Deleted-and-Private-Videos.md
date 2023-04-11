@@ -13,11 +13,13 @@ This application provides pre-filled links and even queries Filmot for archived 
 
 - https://filmot.com/video/{videoId} channel, title, stats, subtitles may be available
 - https://ghostarchive.org/varchive/{videoId} video and some metadata
+- https://www.youtuberecover.com/watch?v={videoId} video metadata
 - https://web.archive.org/web/*/https://www.youtube.com/watch?v={videoId} webpage archive
 - https://web.archive.org/web/2/http://wayback-fakeurl.archive.org/yt/{videoId} direct video archive (wayback header)
 - https://web.archive.org/web/2oe_/http://wayback-fakeurl.archive.org/yt/{videoId} direct video archive (raw video, no wayback header)
 - https://filmot.com/channel/{channelId} unavailable videos will have the error thumbnail
 - https://socialblade.com/youtube/channel/{channelId} some general data, statistics
+- https://www.youtuberecover.com/channel?id={channelId} list of video metadata archived
 
 Aside from googling and searching every data point, these links are a good start to researching unavailable videos. Replace `{videoId}` or `{channelId}` with the id you are looking for or just submit the video to this application which does it for you and provides additional search links.
 
