@@ -315,3 +315,19 @@ Roel Van de Paar, at this current time has 2,002,242 videos uploaded.
 A video which is forever processing (> 12 years)
 
 - https://youtu.be/whZjkLXpID4
+
+### Greyscale preview
+
+A video where the preview is in greyscale, when hovering the mouse over the time bar.
+
+- https://youtu.be/75d4UgvPHQI
+
+<img src="https://i.imgur.com/QqZ1cvL.png" width="400px">
+
+### Video with everything else hidden
+
+Almost all elements in the page are hidden except for the navbar and the video itself.
+
+- https://youtu.be/h0pXBrprI-A
+
+<img src="https://i.imgur.com/oXtFWgc.png" width="400px">
