@@ -326,7 +326,7 @@ A video where the preview is in greyscale, when hovering the mouse over the time
 
 ### Video with everything else hidden
 
-Almost all elements in the page are hidden except for the navbar and the video itself.
+Almost all elements in the page are hidden except for the navbar and the video itself. This particular video was found through an entry on Google's [Ads Transparency site](https://adstransparency.google.com/).
 
 - https://youtu.be/h0pXBrprI-A
 
