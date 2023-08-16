@@ -40,3 +40,4 @@ Various resources directly and indirectly related to YouTube metadata that may b
 - https://hobune.stream/channels/
 - https://clipbase.xyz/
 - https://ytks.app/
+- https://yt.lemnoslife.com/ or its [github](https://github.com/Benjamin-Loison/YouTube-operational-API/)
