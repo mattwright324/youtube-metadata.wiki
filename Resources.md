@@ -37,7 +37,7 @@ Various resources directly and indirectly related to YouTube metadata that may b
 - https://sponsor.ajay.app/
 - https://wiki.sponsor.ajay.app/w/API_Docs
 - https://github.com/arcusmaximus/YTSubConverter
-- https://hobune.stream/channels/
+- https://hobune.stream/channels/ or https://hobune.stream/tpa-h/channels/
 - https://clipbase.xyz/
 - https://ytks.app/
 - https://yt.lemnoslife.com/ or its [github](https://github.com/Benjamin-Loison/YouTube-operational-API/)
