@@ -337,6 +337,6 @@ Almost all elements in the page are hidden except for the navbar and the video i
 The thumbnail of a video deleted more than 5 years ago is still accessible.
 
 - https://youtu.be/k062xKTX_DI
-- https://i.ytimg.com/vi/k062xKTX_DI/hqdefault.jpg
+- https://i.ytimg.com/vi/k062xKTX_DI/maxresdefault.jpg
 
-<img src="https://i.ytimg.com/vi/k062xKTX_DI/hqdefault.jpg" width="400px">
+<img src="https://i.ytimg.com/vi/k062xKTX_DI/maxresdefault.jpg" width="400px">
