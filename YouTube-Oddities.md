@@ -331,3 +331,12 @@ Almost all elements in the page are hidden except for the navbar and the video i
 - https://youtu.be/h0pXBrprI-A
 
 <img src="https://i.imgur.com/oXtFWgc.png" width="400px">
+
+### Still existing thumbnails
+
+The thumbnail of a video deleted more than 5 years ago is still accessible.
+
+- https://youtu.be/k062xKTX_DI
+- https://i.ytimg.com/vi/k062xKTX_DI/hqdefault.jpg
+
+<img src="https://i.ytimg.com/vi/k062xKTX_DI/hqdefault.jpg" width="400px">
