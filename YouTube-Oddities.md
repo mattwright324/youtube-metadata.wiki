@@ -346,11 +346,9 @@ The thumbnail of a video deleted more than 5 years ago is still accessible.
 There are some strange cases where videos are still viewable while the channel is terminated or otherwise inaccessible for some reason.
 
 1. Channel [Google Videos](https://www.youtube.com/channel/UC4y7zOwVOrcL_NXfkKWuQxg) inaccessible for reason `This channel is not available.`
-    - Video still accessible `Google Input Tools: Google Drive Setup`
-    - https://www.youtube.com/watch?v=pARKdhmY1zA
+    - [Google Input Tools: Google Drive Setup](https://www.youtube.com/watch?v=pARKdhmY1zA)
 2. Channel [CYBERXSYSTEMSALGORV1](https://www.youtube.com/channel/UChGZpTf0lz3BwhMxeYcWPdA) inaccessible for reason `This account has been terminated due to multiple or severe violations of YouTube's policy against spam, deceptive practices, and misleading content or other Terms of Service violations.`
-    - Video still accessible `▌ █ ░ ▇ ▀ ▄ ❚ ▒`
-    - https://www.youtube.com/watch?v=7TjPn92tyAk
-    - Video still accessible `▒█ ▒║ ▌ █║▌│▌║▌█◣║█║▌║█▌                        █║▌║█║█`
-    - https://www.youtube.com/watch?v=Y14or8Ouzoo
-
+    - [▌ █ ░ ▇ ▀ ▄ ❚ ▒](https://www.youtube.com/watch?v=7TjPn92tyAk)
+    - [▒█ ▒║ ▌ █║▌│▌║▌█◣║█║▌║█▌                        █║▌║█║█](https://www.youtube.com/watch?v=Y14or8Ouzoo)
+    - [kyRA](https://www.youtube.com/watch?v=b0RaQT8a_FM)
+    - [║█║▌p│▌║▌█▌│▌║▌█▌│▌║▌██║▌│▌║--│║▌║▌█║▌│║▌](https://www.youtube.com/watch?v=igiftODFnS8)
