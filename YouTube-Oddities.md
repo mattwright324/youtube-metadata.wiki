@@ -304,11 +304,15 @@ Sometimes when using an alternative YouTube client, the following video will be 
 
 The following content is not available on this app. Watch this content on the latest version of YouTube.
 
-### Channel with 2 million videos
+### Channels with 1/2 million videos
 
-Roel Van de Paar, at this current time has 2,002,242 videos uploaded.
+Roel Van de Paar, at this current time has `2,035,484` videos uploaded.
 
 - https://www.youtube.com/channel/UCPF-oYb2-xN5FbCXy0167Gg
+
+Knowledge Base, at this current time has `1,054,762` videos uploaded.
+
+- https://www.youtube.com/channel/UCkNRxtDd_X8QuhPqDOKHNVQ
 
 ### Forever processing
 
