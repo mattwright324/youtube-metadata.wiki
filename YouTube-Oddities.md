@@ -356,3 +356,11 @@ There are some strange cases where videos are still viewable while the channel i
     - [▒█ ▒║ ▌ █║▌│▌║▌█◣║█║▌║█▌                        █║▌║█║█](https://www.youtube.com/watch?v=Y14or8Ouzoo)
     - [kyRA](https://www.youtube.com/watch?v=b0RaQT8a_FM)
     - [║█║▌p│▌║▌█▌│▌║▌█▌│▌║▌██║▌│▌║--│║▌║▌█║▌│║▌](https://www.youtube.com/watch?v=igiftODFnS8)
+    - Note: These were watchable at one point but no longer appear to be.
+
+### Super-wide aspect ratio
+
+Breaks the YouTube UI because the video width is so large.
+
+1. https://www.youtube.com/watch?v=z815XfakQCE `3840x128`
+2. https://www.youtube.com/watch?v=QliQ0livbeQ `3840x678`
