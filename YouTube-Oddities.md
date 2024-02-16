@@ -320,11 +320,15 @@ A video which is forever processing (> 12 years)
 
 - https://youtu.be/whZjkLXpID4
 
-### Greyscale preview
+### Greyscale thumbnail
 
-A video where the preview is in greyscale, when hovering the mouse over the time bar.
+A video where the thumbnail is in greyscale.
 
 - https://youtu.be/75d4UgvPHQI
+
+<img src="https://i.imgur.com/RfU1fnP.jpeg" width="400px">
+
+Note: At one point the timeline hover thumbnails were greyscale for this video but something changed and now the only the thumbnail is.
 
 <img src="https://i.imgur.com/QqZ1cvL.png" width="400px">
 
@@ -364,3 +368,23 @@ Breaks the YouTube UI because the video width is so large.
 
 1. https://www.youtube.com/watch?v=z815XfakQCE `3840x128`
 2. https://www.youtube.com/watch?v=QliQ0livbeQ `3840x678`
+
+### Custom CSS Video Title
+
+There currently is only one video with a custom css title.
+
+- https://www.youtube.com/watch?v=QrGrOK8oZG8
+
+![](https://i.imgur.com/F7npEhi.png)
+
+```css
+ytd-watch-metadata[video-id=QrGrOK8oZG8] h1.ytd-watch-metadata {
+      color:#e6d140;
+      font-family:Georgia,serif;
+      font-size:250%;
+      font-variant:small-caps;
+      font-weight:normal;
+      transform:skew(-5deg,0deg);
+      text-shadow:1px 1px #000,1px 1px .1px #000
+}
+```
