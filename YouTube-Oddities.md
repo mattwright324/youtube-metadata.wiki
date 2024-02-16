@@ -123,6 +123,10 @@ The old channel name and reference will never display except in the API.
 Also, to get every video in the API as displayed on the new channel you would need both channel ids.
 Each channel has its own set of videos in the API.
 
+Also interesting to note, when watching a video from the old channel an info icon will appear in the top right that displays the old channel's name on hover.
+
+![image](https://github.com/mattwright324/youtube-metadata/assets/7717432/347e0308-a590-4a4b-824f-e46af3c2e927)
+
 ### More from YouTube
 
 On the sidebar YouTube under 'More from YouTube' there are several subsections of categorized media. These are 'channels' though they are not really channels but they do have channel ids and urls.
