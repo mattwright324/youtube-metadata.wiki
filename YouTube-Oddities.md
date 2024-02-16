@@ -332,7 +332,7 @@ A video where the thumbnail is in greyscale.
 
 <img src="https://i.imgur.com/RfU1fnP.jpeg" width="400px">
 
-Note: At one point the timeline hover thumbnails were greyscale for this video but something changed and now the only the thumbnail is.
+Note: At one point the timeline hover thumbnails were greyscale for this video but something changed and now only the thumbnail is.
 
 <img src="https://i.imgur.com/QqZ1cvL.png" width="400px">
 
