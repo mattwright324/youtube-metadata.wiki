@@ -23,6 +23,10 @@ This application provides pre-filled links and even queries Filmot for archived 
 
 Aside from googling and searching every data point, these links are a good start to researching unavailable videos. Replace `{videoId}` or `{channelId}` with the id you are looking for or just submit the video to this application which does it for you and provides additional search links.
 
+There are also services which do much of the manual checking on several services for you such as
+
+- https://findyoutubevideo.thetechrobo.ca/
+
 If Archive.org doesn't have the video archived there may at least be subtitles available from Filmot. Otherwise, if you really need to find something there are communities you could try reaching out to check if anyone had downloaded it:
 
 - https://www.reddit.com/r/YTdatahoarding/
