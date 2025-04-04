@@ -8,6 +8,8 @@ Various resources directly and indirectly related to YouTube metadata that may b
 - https://videomentions.com/search
 - https://returnyoutubedislike.com/
 - https://returnyoutubedislikeapi.com/swagger/index.html
+- https://mattw.io/youtube-metadata/
+- https://mattw.io/youtube-geofind/location
 - https://developers.google.com/youtube/v3/docs
 - https://developers.google.com/youtube/v3/revision_history
 - https://socialblade.com/
