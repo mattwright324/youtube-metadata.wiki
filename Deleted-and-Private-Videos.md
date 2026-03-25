@@ -20,6 +20,7 @@ This application provides pre-filled links and even queries Filmot for archived 
 - https://filmot.com/channel/{channelId} unavailable videos will have the error thumbnail
 - https://socialblade.com/youtube/channel/{channelId} some general data, statistics
 - https://www.youtuberecover.com/channel?id={channelId} list of video metadata archived
+- https://tube.archivarix.net/?q={videoId or channelId}
 
 Aside from googling and searching every data point, these links are a good start to researching unavailable videos. Replace `{videoId}` or `{channelId}` with the id you are looking for or just submit the video to this application which does it for you and provides additional search links.
 
