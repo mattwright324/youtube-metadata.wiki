@@ -45,3 +45,4 @@ Various resources directly and indirectly related to YouTube metadata that may b
 - https://yt.lemnoslife.com/ or its [github](https://github.com/Benjamin-Loison/YouTube-operational-API/)
 - https://netsg.cs.sfu.ca/youtubedata/
 - https://munkaylol.github.io/thumbnail-finder-revived/
+- https://tube.archivarix.net/
