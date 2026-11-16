@@ -46,3 +46,4 @@ Various resources directly and indirectly related to YouTube metadata that may b
 - https://netsg.cs.sfu.ca/youtubedata/
 - https://munkaylol.github.io/thumbnail-finder-revived/
 - https://tube.archivarix.net/
+- ["YouTube's Recycle Bin"](https://docs.google.com/document/d/1mV5PhumaIJ8mtH8XmohqXkk5fjK_HlqcineMccPQm5A/edit?tab=t.0) - Collection of queries for 0-view videos titled from recording device naming patterns
